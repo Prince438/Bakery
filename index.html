@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Hearth & Crumb Artisan Bakery — freshly baked breads, cakes, pastries and drinks. Visit us daily for today's specials.">
+    <title>Hearth & Crumb | Artisan Bakery</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- ===== HEADER / HERO ===== -->
+    <header class="hero" id="top">
+        <div class="container hero__inner">
+            <p class="hero__label">Est. 2018 · Handcrafted Daily</p>
+            <h1 class="hero__title">Hearth &amp; Crumb</h1>
+            <p class="hero__tagline">Where every loaf tells a story and every bite feels like home.</p>
+            <a href="#menu" class="btn" id="view-menu-btn">View Our Menu</a>
+        </div>
+    </header>
+
+    <!-- ===== TODAY'S SPECIALS ===== -->
+    <section class="specials" id="specials" aria-label="Today's Specials">
+        <div class="container">
+            <h2 class="specials__heading">✦ Today's Specials ✦</h2>
+            <p class="specials__sub">Fresh from the oven this morning</p>
+            <div class="specials__grid">
+
+                <article class="special-card" id="special-1">
+                    <div class="special-card__icon">🥐</div>
+                    <h3 class="special-card__name">Almond Croissant</h3>
+                    <p class="special-card__desc">Flaky, buttery layers filled with house-made almond cream.</p>
+                    <span class="special-card__price">R 32</span>
+                </article>
+
+                <article class="special-card" id="special-2">
+                    <div class="special-card__icon">🍰</div>
+                    <h3 class="special-card__name">Caramel Pecan Tart</h3>
+                    <p class="special-card__desc">Short-crust shell loaded with salted caramel and toasted pecans.</p>
+                    <span class="special-card__price">R 55</span>
+                </article>
+
+                <article class="special-card" id="special-3">
+                    <div class="special-card__icon">🍞</div>
+                    <h3 class="special-card__name">Rosemary Focaccia</h3>
+                    <p class="special-card__desc">Olive-oil drizzled Italian flat bread with sea salt and rosemary.</p>
+                    <span class="special-card__price">R 45</span>
+                </article>
+
+                <article class="special-card" id="special-4">
+                    <div class="special-card__icon">☕</div>
+                    <h3 class="special-card__name">Spiced Chai Latte</h3>
+                    <p class="special-card__desc">Warming blend of black tea, cinnamon, cardamom, and steamed milk.</p>
+                    <span class="special-card__price">R 38</span>
+                </article>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== MENU ===== -->
+    <section class="menu" id="menu" aria-label="Full Menu">
+        <div class="container">
+            <h2 class="section-title">Our Menu</h2>
+
+            <!-- Breads -->
+            <div class="menu-category" id="breads">
+                <h3 class="menu-category__title">🍞 Breads</h3>
+                <div class="menu-items">
+
+                    <article class="menu-item" id="bread-1">
+                        <div class="menu-item__info">
+                            <h4 class="menu-item__name">Classic Sourdough</h4>
+                            <p class="menu-item__desc">48-hour fermented, crispy crust, chewy open crumb.</p>
+                        </div>
+                        <span class="menu-item__price">R 65</span>
+                    </article>
+
+                    <article class="menu-item" id="bread-2">
+                        <div class="menu-item__info">
+                            <h4 class="menu-item__name">Whole Wheat Loaf</h4>
+                            <p class="menu-item__desc">Stone-milled wheat, nutty flavour, dense and hearty.</p>
+                        </div>
+                        <span class="menu-item__price">R 55</span>
+                    </article>
+
+                    <article class="menu-item" id="bread-3">
+                        <div class="menu-item__info">
+                            <h4 class="menu-item__name">Seeded Rye</h4>
+                            <p class="menu-item__desc">Dark rye with poppy and sunflower seeds, slightly tangy.</p>
+                        </div>
+                        <span class="menu-item__price">R 60</span>
+                    </article>
+
+                    <article class="menu-item" id="bread-4">
+                        <div class="menu-item__info">
+                            <h4 class="menu-item__name">Ciabatta Roll (×2)</h4>
+                            <p class="menu-item__desc">Light, airy Italian rolls — perfect for sandwiches.</p>
+                        </div>
+                        <span class="menu-item__price">R 30</span>
+                    </article>
+
+                </div>
+            </div>
+
+            <!-- Cakes -->
+            <div class="menu-category" id="cakes">
+                <h3 class="menu-category__title">🎂 Cakes</h3>
+                <div class="menu-items">
+
+                    <article class="menu-item" id="cake-1">
+                        <div class="menu-item__info">
+                            <h4 class="menu-item__name">Lemon Drizzle Slice</h4>
+                            <p class="menu-item__desc">Moist sponge soaked in fresh lemon syrup, glazed with icing.</p>
+                        </div>
+                        <span class="menu-item__price">R 42</span>
+                    </article>
+
+                    <article class="menu-item" id="cake-2">
+                        <div class="menu-item__info">
+                            <h4 class="menu-item__name">Chocolate Fudge Cake</h4>
+                            <p class="menu-item__desc">Three layers of dark chocolate sponge with ganache frosting.</p>
+                        </div>
+                        <span class="menu-item__price">R 52</span>
+                    </article>
+
+                    <article class="menu-item" id="cake-3">
+                        <div class="menu-item__info">
+                            <h4 class="menu-item__name">Red Velvet Slice</h4>
+                            <p class="menu-item__desc">Classic red velvet with cream-cheese frosting.</p>
+                        </div>
+                        <span class="menu-item__price">R 48</span>
+                    </article>
+
+                    <article class="menu-item" id="cake-4">
+                        <div class="menu-item__info">
+                            <h4 class="menu-item__name">Carrot & Walnut Cake</h4>
+                            <p class="menu-item__desc">Spiced carrot sponge, crunchy walnuts, cream-cheese top.</p>
+                        </div>
+                        <span class="menu-item__price">R 45</span>
+                    </article>
+
+                </div>
+            </div>
+
+            <!-- Pastries -->
+            <div class="menu-category" id="pastries">
+                <h3 class="menu-category__title">🥐 Pastries</h3>
+                <div class="menu-items">
+
+                    <article class="menu-item" id="pastry-1">
+                        <div class="menu-item__info">
+                            <h4 class="menu-item__name">Butter Croissant</h4>
+                            <p class="menu-item__desc">Classic French laminated pastry, golden and feather-light.</p>
+                        </div>
+                        <span class="menu-item__price">R 28</span>
+                    </article>
+
+                    <article class="menu-item" id="pastry-2">
+                        <div class="menu-item__info">
+                            <h4 class="menu-item__name">Pain au Chocolat</h4>
+                            <p class="menu-item__desc">Croissant dough wrapped around two sticks of dark chocolate.</p>
+                        </div>
+                        <span class="menu-item__price">R 34</span>
+                    </article>
+
+                    <article class="menu-item" id="pastry-3">
+                        <div class="menu-item__info">
+                            <h4 class="menu-item__name">Cinnamon Danish</h4>
+                            <p class="menu-item__desc">Swirled pastry with cinnamon sugar and vanilla glaze.</p>
+                        </div>
+                        <span class="menu-item__price">R 30</span>
+                    </article>
+
+                    <article class="menu-item" id="pastry-4">
+                        <div class="menu-item__info">
+                            <h4 class="menu-item__name">Ham & Cheese Croissant</h4>
+                            <p class="menu-item__desc">Savoury filled croissant with smoked ham and Gruyère.</p>
+                        </div>
+                        <span class="menu-item__price">R 48</span>
+                    </article>
+
+                </div>
+            </div>
+
+            <!-- Drinks -->
+            <div class="menu-category" id="drinks">
+                <h3 class="menu-category__title">☕ Drinks</h3>
+                <div class="menu-items">
+
+                    <article class="menu-item" id="drink-1">
+                        <div class="menu-item__info">
+                            <h4 class="menu-item__name">Flat White</h4>
+                            <p class="menu-item__desc">Double ristretto with velvety micro-foam milk.</p>
+                        </div>
+                        <span class="menu-item__price">R 35</span>
+                    </article>
+
+                    <article class="menu-item" id="drink-2">
+                        <div class="menu-item__info">
+                            <h4 class="menu-item__name">Loose-Leaf Earl Grey</h4>
+                            <p class="menu-item__desc">Bergamot-scented black tea, served with lemon and honey.</p>
+                        </div>
+                        <span class="menu-item__price">R 28</span>
+                    </article>
+
+                    <article class="menu-item" id="drink-3">
+                        <div class="menu-item__info">
+                            <h4 class="menu-item__name">Fresh Orange Juice</h4>
+                            <p class="menu-item__desc">Squeezed to order — bright, no sugar added.</p>
+                        </div>
+                        <span class="menu-item__price">R 32</span>
+                    </article>
+
+                    <article class="menu-item" id="drink-4">
+                        <div class="menu-item__info">
+                            <h4 class="menu-item__name">Hot Chocolate</h4>
+                            <p class="menu-item__desc">Rich Belgian chocolate melted into steamed whole milk.</p>
+                        </div>
+                        <span class="menu-item__price">R 38</span>
+                    </article>
+
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- ===== ABOUT & HOURS ===== -->
+    <section class="about" id="about" aria-label="About Us and Opening Hours">
+        <div class="container about__inner">
+
+            <div class="about__text">
+                <h2 class="section-title">About Us</h2>
+                <p>Hearth &amp; Crumb was born out of a love for slow food and honest ingredients. Every item on our menu is baked fresh each morning using stone-milled flours, local dairy, and time-honoured techniques — no shortcuts, no preservatives.</p>
+                <p>We believe a great loaf deserves time, and a great café deserves warmth. Pull up a chair, breathe in the smell of fresh bread, and stay a while.</p>
+            </div>
+
+            <div class="about__hours">
+                <h2 class="section-title">Opening Hours</h2>
+                <table class="hours-table" aria-label="Opening Hours">
+                    <tbody>
+                        <tr><td>Monday – Friday</td><td>07:00 – 17:00</td></tr>
+                        <tr><td>Saturday</td><td>07:00 – 14:00</td></tr>
+                        <tr><td>Sunday</td><td>08:00 – 12:00</td></tr>
+                        <tr class="hours-table__note"><td colspan="2">Closed on public holidays</td></tr>
+                    </tbody>
+                </table>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- ===== CONTACT ===== -->
+    <section class="contact" id="contact" aria-label="Contact Information">
+        <div class="container contact__inner">
+            <h2 class="section-title">How to Reach Us</h2>
+            <div class="contact__details">
+                <p class="contact__item" id="contact-address">📍 <strong>Address:</strong> 12 Wheat Lane, Bakkershoek, Cape Town, 7600</p>
+                <p class="contact__item" id="contact-phone">📞 <strong>Phone:</strong> +27 21 000 1234</p>
+                <p class="contact__item" id="contact-email">✉️ <strong>Email:</strong> hello@hearthandcrumb.co.za</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== FOOTER ===== -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 Hearth &amp; Crumb Artisan Bakery. All rights reserved.</p>
+            <a href="#top" class="footer__back-top">Back to top ↑</a>
+        </div>
+    </footer>
+
+</body>
+</html>
