@@ -274,5 +274,41 @@
         </div>
     </footer>
 
+    <!-- ===== CART OVERLAY (dims background when drawer is open) ===== -->
+    <div class="cart-overlay" id="cart-overlay"></div>
+
+    <!-- ===== CART DRAWER ===== -->
+    <aside class="cart-drawer" id="cart-drawer" aria-label="Shopping Cart">
+
+        <div class="cart-drawer__header">
+            <h2 class="cart-drawer__title">🛒 Your Cart</h2>
+            <button class="cart-drawer__close" id="cart-close" aria-label="Close cart">✕</button>
+        </div>
+
+        <p class="cart-empty" id="cart-empty">
+            Your cart is empty.<br>Tap <strong>+ Add</strong> on any menu item to get started.
+        </p>
+
+        <div class="cart-body" id="cart-body"></div>
+
+        <div class="cart-footer" id="cart-footer">
+            <div class="cart-total-row">
+                <span>Total</span>
+                <span class="cart-total-amount" id="cart-total">R 0.00</span>
+            </div>
+            <button class="btn cart-order-btn" id="cart-order">Place Order</button>
+            <button class="cart-clear-btn" id="cart-clear">Clear cart</button>
+        </div>
+
+    </aside>
+
+    <!-- ===== FLOATING CART TOGGLE BUTTON ===== -->
+    <button class="cart-toggle" id="cart-toggle" aria-label="Open cart">
+        🛒
+        <span class="cart-badge" id="cart-badge">0</span>
+    </button>
+
+    <script type="module" src="/cart.js"></script>
+
 </body>
 </html>
